@@ -1,3 +1,14 @@
+> **CultureReset fork of [a9gent/mindfs](https://github.com/a9gent/mindfs).** Access your personal AI agents and workstation data anywhere, anytime through MindFS.
+>
+> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** AGPL-3.0, from upstream. For updates and issues, use [upstream](https://github.com/a9gent/mindfs).
+>
+> The upstream README follows unchanged.
+
+---
+
 # MindFS
 
 [English](./README.md) | [简体中文](./README.zh.md) | [Official Site](https://relay.a9gent.com/) | [Discord](https://discord.gg/YPJMqeWSn) | [Twitter](https://x.com/yandc18) | [【wechat group】](#wechat-group) | [Competitive Analysis](./docs/remote-vibe-project-comparison.md) | [Competitive Analysis PPT](./docs/remote-vibe-project-comparison.pdf)
