@@ -1,11 +1,22 @@
-> **CultureReset fork of [a9gent/mindfs](https://github.com/a9gent/mindfs).** Access your personal AI agents and workstation data anywhere, anytime through MindFS.
->
-> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** AGPL-3.0, from upstream. For updates and issues, use [upstream](https://github.com/a9gent/mindfs).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of [a9gent/mindfs](https://github.com/a9gent/mindfs). Access your personal AI agents and workstation data anywhere, anytime through MindFS.
+
+- **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+- **Does anything run from it:** No.
+- **License:** AGPL-3.0, from upstream.
+
+### What this fork changes
+
+Compared with upstream `main` (checked 2026-12-07), the default branch `main` has 1 CultureReset commit and is 107 upstream commits behind:
+
+- `c5f7a5b` (2026-11-11) "docs: add a clear README of what this repo is and how it works". This added an 11-line "CultureReset fork" banner at the top of `README.md`. No code, config or other files changed. This section replaces that banner.
+
+The default branch has **no code changes**. Everything below this section is upstream's code and README as of the last sync.
+
+**Last month (since 2026-11-07):** `c5f7a5b` 2026-11-11 docs: add a clear README of what this repo is and how it works.
+
+For updates and issues, use [upstream](https://github.com/a9gent/mindfs). The upstream README follows unchanged.
 
 ---
 
